@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav{
+    width: 100%;
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 100px;
+    border-bottom: 1px solid gray;
+}
+.nav>button{
+    padding: 10px 20px;
+}
+.login{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    background-color: rgba(0, 0, 0, 0.776);
+}
+.loginform{
+    width: 500px;
+    height: 300px;
+    background-color: white;
+
+}
+.loginform>button{
+    float: right;
+    margin: 10px;
+}
+button{
+    cursor: pointer;
+    padding: 10px 20px;
+
+}
